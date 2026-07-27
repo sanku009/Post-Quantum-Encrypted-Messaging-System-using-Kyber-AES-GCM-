@@ -1,0 +1,19 @@
+# PCQ Messenger - Python dependencies
+# Pin exact versions for reproducible builds.
+#
+# NOTE: liboqs (Open Quantum Safe) is NOT listed here because it requires
+# system-level compilation. To install real Kyber-512 support:
+#   pip install liboqs-python
+# or use the provided Docker image (docker-compose-full.yml).
+# Without liboqs, the app falls back to a simulated Kyber implementation.
+
+cryptography==44.0.0
+prometheus_client==0.21.1
+rich==14.0.0
+websockets==14.2
+flask==3.1.1
+aiohttp==3.11.18
+
+# Testing
+pytest==8.3.5
+pytest-asyncio==0.25.3
